@@ -6,7 +6,7 @@ I am a fourth-year student in the Biochemistry Specialist program. I am currentl
 Feel free to reach me at izzy.li@mail.utoronto.ca
 
 # Journal
-1. [Account setup]
+1. [Account setup]https://github.com/bcb420-2024/Isabel_Li/wiki/Account-setup
 
 
 
