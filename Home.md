@@ -1,0 +1,14 @@
+Welcome to the Isabel_Li wiki!
+
+# Introduction
+I am a fourth-year student in the Biochemistry Specialist program. I am currently doing research at the Grynpas Lab in the Lunenfeld-Tanenbaum Research Institute focused on investigating novel preservation methods for osteochondral allografts. I am taking this course as I wanted to further my bioinformatic knowledge that I've learnt from a previous class.
+
+Feel free to reach me at izzy.li@mail.utoronto.ca
+
+# Journal
+1. [Account setup]
+
+
+
+
+
