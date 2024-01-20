@@ -7,6 +7,7 @@ Feel free to reach me at izzy.li@mail.utoronto.ca
 
 # Journal
 1. [Account setup](https://github.com/bcb420-2024/Isabel_Li/wiki/Account-setup)
+2. [Create new docker image](https://github.com/bcb420-2024/Isabel_Li/wiki/Creating-own-Docker-image)
 
 
 
