@@ -21,5 +21,5 @@ RUN R -e 'BiocManager::install("DESeq2")'
  # Conclusion
 Today I was able to make a new docker image and create a new rnotebook using the docker image. I found this homework difficult, specifically at step 4, but I was eventually able to figure it out. It was difficult because I kept on recieving an error that the Dockerfile could not be found
 
-References
+# References
 1. https://docs.docker.com/build/building/base-images/
