@@ -14,7 +14,7 @@ RUN R -e 'BiocManager::install("DESeq2")'
 + `-t` specifies the tag name and `-f` is to specify where the docker file is.
 5. Run `docker run -e PASSWORD=changeit -v ${PWD}:/home/rstudio/projects -p 8787:8787 bcb420_hw2`.
 6. Go to localhost:8787
-7. Create a new RNotebook, `gene_exp_matrix to create a 5 by 10 matrix of random integers with column names 'cond1, cond2, cond3, cond4, cond5, ctrl1, ctrl2, ctrl3, ctrl4, ctrl5' and row names 'gene1, gene2, gene3 ...'. Then, compute the fold change for each gene by dividing the average of expression values in the condition samples (cond1 - cond5) by the average of expression values in the control samples (ctrl1 - ctrl5).
+7. Create a new RNotebook, `gene_exp_matrix` to create a 5 by 10 matrix of random integers with column names 'cond1, cond2, cond3, cond4, cond5, ctrl1, ctrl2, ctrl3, ctrl4, ctrl5' and row names 'gene1, gene2, gene3 ...'. Then, compute the fold change for each gene by dividing the average of expression values in the condition samples (cond1 - cond5) by the average of expression values in the control samples (ctrl1 - ctrl5).
 8. Push the docker file `dockerfile.txt` and the basic RNotebook to my github repo.
 
 
