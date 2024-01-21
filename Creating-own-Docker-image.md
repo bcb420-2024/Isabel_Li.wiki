@@ -10,7 +10,7 @@ RUN R -r 'install.packages(c(“pheatmap”))'
 RUN R -e 'BiocManager::install("DESeq2")'
 ```
 3. Save the text file as 'dockerfile'
-4. Run the following command `docker build -t bcb420_hw2 . -f dockerfile.txt in the terminal. 
+4. Run the following command `docker build -t bcb420_hw2 . -f dockerfile.txt` in the terminal. 
 + `-t` specifies the tag name and `-f` is to specify where the docker file is.
 5. Run 'docker run -e PASSWORD=changeit -v ${PWD}:/home/rstudio/projects -p 8787:8787 bcb420_hw2`.
 6. Go to localhost:8787
