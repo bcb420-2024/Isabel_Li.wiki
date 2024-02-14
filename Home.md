@@ -11,7 +11,7 @@ Feel free to reach me at izzy.li@mail.utoronto.ca
 3. [Choosing a dataset (Assignment 1)](https://github.com/bcb420-2024/Isabel_Li/wiki/3.-Choosing-a-dataset-(Assignment-1))
 
 # Assignments
-
+- [A1](https://github.com/bcb420-2024/Isabel_Li/wiki/Assignment-1)
 
 
 
