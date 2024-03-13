@@ -5,7 +5,7 @@ The objective of assignment 2 is to learn how to calculate differentially expres
 ## Loading the data
 - The first step was to load the data from assignment 1. 
 - Once I loaded the data in which the low reads were filtered out, I normalized it using the edgeR package.
-- 
+
 ## Differential expression
 - The first step was to create a model design for my analysis. I created to model matrices: one for healthy control vs. AOSD-MAS and another for healthy control vs AOSD.
 - The next step is to estimate dispersion and fit the models using the dispersion
