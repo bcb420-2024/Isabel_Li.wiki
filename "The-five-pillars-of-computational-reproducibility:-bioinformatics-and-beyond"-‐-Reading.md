@@ -33,6 +33,3 @@ Here I will be reflecting on what I've learn from a paper on computational repro
 7. Continuous validation
     * Regular code testing is needed especially when updating code or data.
     * Code should be corrected if it fails validation.
-
-
-# Conclusion
