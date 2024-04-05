@@ -8,7 +8,7 @@ Feel free to reach me at izzy.li@mail.utoronto.ca
 # Journal
 1. [Account setup](https://github.com/bcb420-2024/Isabel_Li/wiki/1.-Account-setup)
 2. [Create new docker image](https://github.com/bcb420-2024/Isabel_Li/wiki/Creating-own-Docker-image)
-3. ["Five Pillars of Computational Reproducibility: Bioinformatics and Beyond"]
+3. ["Five Pillars of Computational Reproducibility: Bioinformatics and Beyond"](https://github.com/bcb420-2024/Isabel_Li/wiki/%22The-five-pillars-of-computational-reproducibility:-bioinformatics-and-beyond%22-%E2%80%90-Reading)
 4. ["Reproducible, scalable, and sharable analysis pipelines with bioinformatics workflow managers"]
 5. ["RNA sequencing: The teenage years"]
 6. ["Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions"]
