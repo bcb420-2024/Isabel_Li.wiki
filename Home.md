@@ -22,7 +22,7 @@ Feel free to reach me at izzy.li@mail.utoronto.ca
 14. [Finding and annotation dataset (Assignment 2)](https://github.com/bcb420-2024/Isabel_Li/wiki/4.-Finding-an-annotation-dataset-(Assignment-2))
 15. [G:Profiler homework](https://github.com/bcb420-2024/Isabel_Li/wiki/4.-G:Profiler-(homework))
 16. ["Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles"]
-17. [GSEA homework]
+17. [GSEA homework](https://github.com/bcb420-2024/Isabel_Li/wiki/11.-GSEA-(Homework))
 18. [Cytoscape homework]
 19. [Enrichment map automation homework]
 
