@@ -29,8 +29,8 @@ Feel free to reach me at izzy.li@mail.utoronto.ca
 
 # Assignments
 - [A1](https://github.com/bcb420-2024/Isabel_Li/wiki/Assignment-1)
-- [A2]()
-- [A3]()
+- [A2](https://github.com/bcb420-2024/Isabel_Li/wiki/Assignment-2)
+- [A3](https://github.com/bcb420-2024/Isabel_Li/wiki/Assignment-3)
 
 
 
