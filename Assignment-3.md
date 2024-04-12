@@ -1,4 +1,5 @@
 # Objective
+The objective of this assignment is to
 
 # Progress
 ## GSEA
@@ -10,7 +11,7 @@
 4. Click on Apps -> 'EnrichmentMap'
 5. In the ‘Create EnrichmentMap’ window, add a dataset of the GSEA type by clicking on the ‘+’ plus sign.
 6. Use the parameters shown in the image below
-![image](https://github.com/bcb420-2024/Isabel_Li/assets/152331527/2d5d3ab8-9320-421f-a596-53c4f7de9268)
+![image](https://github.com/bcb420-2024/Isabel_Li/assets/152331527/8290e3cc-26f8-4b63-b0d9-37cc32357837)
 7. Click build (bottom right)
 Below is the resulting network prior to manual layout
 ![image](https://github.com/bcb420-2024/Isabel_Li/assets/152331527/d2848aa7-191d-4f2e-aad6-dbc193168c95)
@@ -18,9 +19,11 @@ Below is the resulting network prior to manual layout
 9. Click on 'Create Annotation' -> Go to Advanced tab -> Select Layer network to prevent cluster overlap.
 Below is the annotated network:
 ![image](https://github.com/bcb420-2024/Isabel_Li/assets/152331527/bf3273b4-d9fe-42cb-baf6-6fb6ee741759)
+10. Then we collapsed the network to better see the biological themes
 
-10. 
+## Post Analysis
 
 # Conclusion
+In conclusion I have learnt so many skills through out this course. Unfortunately, I was not able to automate Cytoscape, but I hope to try again in the future. In the assignments, I was able to learn how to prepare data and conduct enrichment analysis on the genes. Here, I was able to find many of the same results as the original paper did.
 
-# References
+
