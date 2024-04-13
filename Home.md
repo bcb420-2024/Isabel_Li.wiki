@@ -24,7 +24,6 @@ Feel free to reach me at izzy.li@mail.utoronto.ca
 16. ["Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles"]
 17. [GSEA homework](https://github.com/bcb420-2024/Isabel_Li/wiki/11.-GSEA-(Homework))
 18. [Cytoscape homework](https://github.com/bcb420-2024/Isabel_Li/wiki/12.-Cytoscape-homework)
-19. [Enrichment map automation homework](https://github.com/bcb420-2024/Isabel_Li/wiki/19.-Enrichment-map-automation-homework)
 
 
 # Assignments
