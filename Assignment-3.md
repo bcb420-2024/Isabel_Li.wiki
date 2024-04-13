@@ -36,6 +36,19 @@ Below is the annotated network:
 4. Click on 'Load on File' and locate the gene set downloaded.
 5. Click on 'Finish'.
 
+# Interpretation
+1. Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
+
+    In the paper, they studied the most serious complication of AOSD which is macrophage activation syndrome that is initated by the activation of immune system and a cytokine storm. As mentioned previously, we have seen in both the ORA and GSEA that pathways related to immune system activation is enriched and upregulated in patients with AOSDMAS which supports the mechanism discussed in the paper. I also saw that in our enrichment analyses that surface markers of monocytes were enriched which is also found in the paper. These surface markers have costimulatory behaviour that enhances each other’s activities and are mostly found on intermediate monocytes.
+
+    In the paper’s GO enrichment analysis, they revealed genes that were enriched in the AOSDMAS group which are involved in defense response to virus and cytokine-mediated signalling pathways which agrees with the results in this analysis and analysis from assignment 2. One difference is in the paper, there were pathways related to nuclear division that were enriched in AOSDMAS patients whereas my results did not show that.
+
+    Unfortunately, the paper did not report genes that were downregulated so I am not able to compare this portion of the results.
+
+2. Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your result?
+
+    Yes, there has been many sources of evidence showing the role of the innate system activation during the pathogenesis of AOSD. One publication has shown that macrophages and neutrophils initiate and facilitate inflammation in patients with AOSD.  Another group has also shown that the activated monocytes migrate and accumulate in tissues and differentiate into pro-inflammatory macrophages. These publications further support the findings in this assignment that the there is an increased immune response associated with activated monocytes in AOSD patients with and without MAS.
+
 # Conclusion
 In conclusion I have learnt so many skills through out this course. Unfortunately, I was not able to automate Cytoscape, but I hope to try again in the future. In the assignments, I was able to learn how to prepare data and conduct enrichment analysis on the genes. Here, I was able to find many of the same results as the original paper did.
 
